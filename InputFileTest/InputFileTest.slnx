@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="InputFileTest.AppHost/InputFileTest.AppHost.csproj" />
+  <Project Path="InputFileTest.ServiceDefaults/InputFileTest.ServiceDefaults.csproj" />
+  <Project Path="InputFileTest/InputFileTest.csproj" />
+</Solution>
